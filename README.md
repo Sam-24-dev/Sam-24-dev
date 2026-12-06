@@ -1,111 +1,124 @@
-<div align="center">
+# Samir Leonardo Caizapasto Hernández
 
-  <a href="https://portafolio-samir-tau.vercel.app/">
-    <img src="./assets/banners/profile-banner.png" alt="Samir Caizapasto - Junior Data Engineer and Data Analyst" width="100%" />
-  </a>
+**Data Engineering & Analytics | Applied ML & Software Engineering**
 
-  <!-- Top Value Proposition Animation -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=4000&color=A960FF&center=true&vCenter=true&width=850&height=60&lines=Turning+Data+into+Competitive+Advantage+%E2%9A%A1;ETL+Pipelines+%7C+Data+Engineering+%7C+Architecture+%F0%9F%9B%A0%EF%B8%8F;Business+Intelligence+%7C+Data+Analytics+%7C+Dashboarding+%F0%9F%93%8A" alt="Value Proposition" />
+From raw data to reliable systems and meaningful decisions.
 
-  <br />
-  <h2>Junior Data Engineer &amp; Data Analyst | Building Reliable Pipelines + BI-Ready Data Products</h2>
-  <p>I turn messy, multi-source data into <strong>validated pipelines</strong>, <strong>analytics-ready models</strong>, and <strong>decision-focused dashboards</strong>.</p>
-  <p><strong>Proof of impact:</strong> <strong>133+ automated tests</strong> · <strong>1.2M+ records processed</strong> · <strong>up to 40% faster SQL workloads</strong> · <strong>$16.66K opportunity identified</strong></p>
-  <p>📍 Guayaquil, Ecuador · Open to <strong>Trainee / Junior Data Engineer</strong> and <strong>Data Analyst / BI Analyst</strong> roles · <strong>Remote / Hybrid LATAM-US</strong></p>
+Guayaquil, Ecuador · Open to internships, trainee programs, and junior roles.
 
-  <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 10px;">
-    <a href="https://portafolio-samir-tau.vercel.app/cv/SamirCaizapastoCV.pdf">
-      <img src="https://img.shields.io/badge/📄_Resume-Download_CV-2b3137?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" />
-    </a>
-    <a href="https://portafolio-samir-tau.vercel.app/">
-      <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-success?style=for-the-badge&logo=vercel&logoColor=white" />
-    </a>
-    <a href="https://www.linkedin.com/in/samir-caizapasto/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="mailto:samir.leonardo.caizapasto04@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-  </div>
+[Portfolio](https://portafolio-samir-tau.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/samir-caizapasto/) · [Email](mailto:samir.leonardo.caizapasto04@gmail.com)
 
-</div>
+![Isometric data flow from scattered inputs through validation and structured models to an analytics dashboard](./assets/banners/profile-banner-v2.webp)
 
----
+[Selected projects](#selected-projects) · [Technical focus](#technical-focus) · [Education and credentials](#education-and-credentials)
 
-## ⚡ Recruiter Snapshot
+## Selected projects
 
-| Area | Signal |
-|:--|:--|
-| **Target roles** | Trainee / Junior Data Engineer · Data Analyst / BI Analyst |
-| **Main value** | I build reliable data pipelines and turn them into BI-ready decision products |
-| **Engineering proof** | 133+ tests · Pandera validation · DuckDB/dbt · CI/CD · scheduled workflows |
-| **Analytics proof** | Power BI dashboards · DAX · KPI modeling · revenue gap analysis |
-| **Business impact** | $16.66K opportunity identified · 1.2M+ records processed · up to 40% faster SQL workloads |
-| **Availability** | Remote / Hybrid · LATAM / US-friendly teams |
+### 01 · [Chicago Building Energy Benchmarking](https://github.com/Sam-24-dev/chicago-energy-benchmarking-analysis)
 
----
+**Reproducible analytics · Python, pandas, SQLite, Jupyter**
 
-## 🧭 Dual Track Positioning
+Our ESPOL team analyzed **28,329 property-year records**, with 30 original variables across 2014–2023, to answer ten analytical questions. I coordinated the project and handled data preparation, validation, documentation, and integration. Kevin Matías Morocho Sani contributed exploration and statistical and visual review; Luis Alberto Luna Arana developed five additional metrics in a separate notebook.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛠️ Data Engineering Track</h3>
-      <p><strong>I build reproducible data systems with validation, testing, and automated delivery.</strong></p>
-      <ul>
-        <li>ETL/ELT pipeline development.</li>
-        <li>Data contracts and quality gates with Pandera.</li>
-        <li>DuckDB/dbt analytical transformation layers.</li>
-        <li>CI/CD validation and scheduled refresh workflows.</li>
-        <li>Versioned artifacts and runbooks for maintainable delivery.</li>
-      </ul>
-      <p>🔗 <strong>Best-fit projects:</strong></p>
-      <ul>
-        <li><a href="https://ride-fare-etl-pipeline-web.vercel.app/">RideFare — Pricing Intelligence Platform</a></li>
-        <li><a href="https://sam-24-dev.github.io/Technology-trend-analysis-platform/">Technology Trend Analysis Platform</a></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Data Analysis / BI Track</h3>
-      <p><strong>I translate data into KPI models, dashboards, and business recommendations.</strong></p>
-      <ul>
-        <li>KPI definition and business metric modeling.</li>
-        <li>Power BI dashboards for executive reporting.</li>
-        <li>DAX measures and storytelling layouts.</li>
-        <li>Customer, seller and market segmentation.</li>
-        <li>Insight-to-action recommendations for stakeholders.</li>
-      </ul>
-      <p>🔗 <strong>Best-fit projects:</strong></p>
-      <ul>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiNzE3YmU3ZDktN2M3Yi00ODY5LTk2OTktOGI0NmE3YmU1ZDdiIiwidCI6ImI3YWY4Y2FmLTgzZDgtNDY0NC04NWFlLTMxN2M1NDUyMjNjMSIsImMiOjR9&pageName=b29252d974b9cb52bd7f">Customer Profile Analytics Dashboard</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiOTk5YTE0MjItZTNiOC00ZmI0LWI1NDUtZDY2ZThjZTYxYmQ0IiwidCI6ImI3YWY4Y2FmLTgzZDgtNDY0NC04NWFlLTMxN2M1NDUyMjNjMSIsImMiOjR9">Grocery Sales BI Dashboard</a></li>
-        <li><a href="https://sam-24-dev.github.io/eSports-Analytics-Dashboard/">eSports Analytics Dashboard LATAM</a></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+The [portfolio release PR](https://github.com/Sam-24-dev/chicago-energy-benchmarking-analysis/pull/15) documents **38/38 local tests** and four notebooks executed in clean kernels. These are recorded local checks, not a remote CI result.
 
----
+[Project cover](https://github.com/Sam-24-dev/chicago-energy-benchmarking-analysis/blob/main/docs/assets/social-preview.png) · [Notebook guide](https://github.com/Sam-24-dev/chicago-energy-benchmarking-analysis/tree/main/notebooks)
 
-## 📌 Impact Metrics
+### 02 · [RideFare — Data Engineering & Analytics Pipeline](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline)
 
-<div align="center">
+**Data contracts and SQL modeling · Polars, Pandera, Parquet, DuckDB, dbt, Next.js**
 
-| Metric | Proof of Impact |
-|:--|:--|
-| ✅ **133+ automated tests** | Production-style data platforms with CI quality gates |
-| ⚡ **Up to 40% faster queries** | SQL tuning and indexing for analytical workloads |
-| 💰 **$16.66K performance gap identified** | BI analysis for business decision prioritization |
-| 📦 **1.2M+ records processed** | Dynamic pricing pipeline with explainable ML artifacts |
-| 🧪 **126 tests in eSports project** | Reliable ETL + analytics delivery workflow |
+The pipeline traces validated source rows through SQL marts to weighted fare aggregates and dashboard exports. The versioned example contains four rides and four weather records: it shows the workflow, not market-wide behavior. The ML component is experimental.
 
-</div>
+[Versioned README](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/blob/117f887416b9cd622447cfe73dc81eb52676f49e/README.md) · [Editorial closeout PR](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/pull/30)
 
----
+### 03 · [Technology Trend Analysis Platform](https://github.com/Sam-24-dev/Technology-trend-analysis-platform)
 
-## 🧪 Portfolio Quality Index
+**Multi-source ETL · Python, Pandera, DuckDB, Flutter Web**
 
-Automated audit of flagship projects (CI/CD, tests, docs, demos, and latest updates).
+The pipeline brings GitHub, Stack Overflow, and Reddit signals into one dashboard. It validates inputs and keeps each source visible alongside the combined ranking. The dashboard presents historical snapshots, not a live feed.
+
+<img src="./assets/architecture/tech-trends-architecture.png" alt="Conceptual diagram connecting GitHub, Stack Overflow, and Reddit to a Python pipeline, Pandera validation, DuckDB, and Flutter Web" width="400" />
+
+[Dashboard](https://sam-24-dev.github.io/Technology-trend-analysis-platform/) · [Refresh history](https://github.com/Sam-24-dev/Technology-trend-analysis-platform/actions)
+
+### 04 · [Ecuador Prioritizer](https://github.com/Sam-24-dev/ecuador-prioritizer)
+
+**Human-in-the-loop applied ML · React, TypeScript, FastAPI, Python**
+
+I continued this collaborative project as a public pilot that ranks news and claims for human review. Its signals help reviewers decide what to check first, not whether a claim is true. The training data and model bundle are not public.
+
+[Public pilot](https://ecuador-prioritizer.scaizapa.workers.dev/) · [Model card](https://github.com/Sam-24-dev/ecuador-prioritizer/blob/main/docs/MODEL_CARD.md) · [Documented screenshots](https://github.com/Sam-24-dev/ecuador-prioritizer#capturas-del-flujo)
+
+### 05 · [Digital Logic Lab](https://github.com/Sam-24-dev/Logis-Gates-Challenge-Game)
+
+**Interactive software · React, TypeScript, SVG**
+
+An interactive lab for learning digital logic through circuit challenges. Circuit evaluation and the truth table share the same logic, so the interface can explain the result. Version **2.3.1** documented **228 passing tests** in its [October 11, 2026 CI run](https://github.com/Sam-24-dev/Logis-Gates-Challenge-Game/actions/runs/38154439987).
+
+<img src="./assets/thumbnails/digital-logic-lab-v2.3.1.webp" alt="Digital Logic Lab AND gate lesson showing two active inputs, an active output, and the matching row highlighted in the truth table" width="560" />
+
+*Version 2.3.1 demo capture · October 12, 2026 UTC · [Original screenshot](https://github.com/Sam-24-dev/Logis-Gates-Challenge-Game/blob/1c8154770a2fa1a4a48278ba88d511a11d07d06b/documentation/images/readme/01-practica-and-v2.3.1.png)*
+
+[Try the lab](https://logis-gates-challenge-game.vercel.app/)
+
+### 06 · [Customer Profile Analytics](https://github.com/Sam-24-dev/customer-profile-analytics-powerbi)
+
+**Segmentation and BI storytelling · Python, Power BI, DAX**
+
+An individually curated portfolio case based on a group bootcamp assignment. It connects reproducible data preparation to a Power BI report on customer segments, spending behavior, and customer value.
+
+<img src="./assets/thumbnails/customer-profile-preview.png" alt="Power BI executive summary with customer filters and charts comparing spending and premium-product participation" width="560" />
+
+[Open the Power BI executive summary][customer-pbi]
+
+## Technical focus
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-365C86?style=flat)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+- 🧱 **Data Engineering** — Python ETL/ELT, Polars and Parquet, Pandera contracts, dbt marts.
+- 🛠️ **Backend & Databases** — FastAPI, Django API contributions, SQL with DuckDB, SQLite, PostgreSQL, and MySQL.
+- 📊 **Analytics & Business Intelligence** — Power BI, DAX, segmentation, KPI definition, and clear reporting.
+- 🖥️ **Frontend & Software Engineering** — TypeScript, React and SVG interfaces; Next.js and Flutter Web analytics delivery.
+- 🧪 **Applied Machine Learning** — human-reviewed ranking and experimental fare modeling, with limits stated alongside results.
+- 🔍 **Engineering Practices** — regression testing, Git and pull requests, data validation, and reproducibility notes.
+
+## Contributions and additional work
+
+- [**DistriBonilla** · PR #26](https://github.com/anzagood1/Distribonilla/pull/26) · corrected a PostgreSQL inventory update path and added regression coverage in a collaborative project.
+- [**FreelanceFlow** · PR #195](https://github.com/Sam-24-dev/freelanceflow/pull/195) · implemented server-authoritative service edits, merged into the Phase 2 feature branch.
+- [**Grocery Sales BI** · Power BI][grocery-pbi] · identified an approximately **$16.66K gap** between the highest and lowest seller totals, not recovered revenue.
+- [**Rice Crop Analytics**](https://github.com/Sam-24-dev/Analisis-Cultivo-Arroz) · modeled a recovery scenario from a **−5.58%** baseline ROI to a **+15% target** (+20.58 percentage points); the target was not an observed outcome.
+- [**eSports Analytics Dashboard**](https://github.com/Sam-24-dev/eSports-Analytics-Dashboard) · Python ETL, JSON data contracts, and a dashboard that separates historical metrics from experimental player projections.
+- [**Data center cooling benchmark**](https://github.com/Sam-24-dev/datacenter-cooling-benchmark) · ESPOL team research in progress. Workload and weather inputs are characterized; simulation and controller evaluation remain pending.
+
+## Education and credentials
+
+**Computer Engineering** · [Escuela Superior Politécnica del Litoral (ESPOL)](https://www.fiec.espol.edu.ec/es/carreras-de-grado/computacion)
+
+**Professional certifications**
+
+- [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/users/samirleonardocaizapastohernandez-2266/credentials/a021695b53220029) · Apr 2026
+- [Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)](https://www.credly.com/badges/7ba4ed36-3918-4cc3-9661-8fa869b022ed) · Mar 2026
+- [DataCamp Data Analyst Associate](https://www.datacamp.com/certificate/DAA0019896448643) · Mar 2026
+
+**Training and participation**
+
+- [Data-Driven Decisions Specialist](https://www.acreditta.com/credential/9a908bad-12b0-4134-99ea-06ca940a92e3?resource_type=badge&resource=9a908bad-12b0-4134-99ea-06ca940a92e3) · Coding Bootcamps ESPOL; [ETL and ELT in Python](https://www.datacamp.com/statement-of-accomplishment/course/cf1b953a1835bd22e0acf97bf28d289ffc151ed2?raw=1) · DataCamp coursework.
+- [GCI World](https://weblab.t.u-tokyo.ac.jp/en/lecture/gci/) · Admitted to the program at the Matsuo–Iwasawa Laboratory, The University of Tokyo.
+- [NASA Space Apps Challenge 2025](https://portafolio-samir-tau.vercel.app/certificates/nasa-space-apps-2025.pdf) · Galactic Problem Solver participant.
+
+## GitHub activity
+
+[GitHub activity and pinned work](https://github.com/Sam-24-dev?tab=overview) · [Public repositories](https://github.com/Sam-24-dev?tab=repositories)
+
+<details>
+<summary>Legacy project index — configured indicators</summary>
+
+CI/CD and Tests reflect configured flags, not workflow results. Docs and Demo indicate configured links, not verified availability. Last update reflects the repository push date when available, not dataset freshness.
 
 <!-- PORTFOLIO-QUALITY:START -->
 
@@ -118,356 +131,7 @@ Automated audit of flagship projects (CI/CD, tests, docs, demos, and latest upda
 
 <!-- PORTFOLIO-QUALITY:END -->
 
----
-
-## 🚀 Featured Projects
-
-### 🟫 [RideFare — Production-Style Pricing Intelligence Platform](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline)
-
-**Self-directed Data Engineering · ML · Analytics Product**
-
-> End-to-end pipeline modernization with reproducible commands, validation, ML artifacts and public delivery.
-
-<div align="center">
-  <img src="./assets/thumbnails/ridefare-preview.png" alt="RideFare preview" width="100%" />
-</div>
-
-- **Problem:** Ride pricing analysis started as a notebook-style workflow with limited reproducibility and weak delivery structure.
-- **Built:** CLI-based pipeline stages for ingestion, transformation, training and web export (`ridefare ingest`, `transform`, `train`, `export-web`).
-- **Engineering work:** Pandera validation, DuckDB/dbt transformations, XGBoost + SHAP explainability, CI checks, deterministic JSON exports, preview/prod deploy pipelines and release automation.
-- **Impact:** Production-style pricing intelligence platform processing **1.2M+ records** with public demo routes and transparent ML outputs.
-- **Stack:** Python, Pandera, DuckDB, dbt, XGBoost, SHAP, GitHub Actions, Next.js.
-
-<div align="center">
-  <a href="https://github.com/Sam-24-dev/RideFare-ETL-Pipeline">
-    <img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://ride-fare-etl-pipeline-web.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Open_RideFare-8C582E?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/blob/master/docs/arquitectura.png">
-    <img src="https://img.shields.io/badge/Docs-Architecture_&_Runbooks-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white" />
-  </a>
-</div>
-
-<br>
-
-### 🔷 [Technology Trend Analysis Platform](https://github.com/Sam-24-dev/Technology-trend-analysis-platform)
-**Self-directed Data Engineering · Analytics Engineering**
-
-> Multi-source ETL platform with data contracts, CI/CD, DuckDB analytics and dashboard delivery.
-
-<div align="center">
-  <img src="./assets/thumbnails/tech-trends-preview.png" alt="Technology Trends preview" width="100%" />
-</div>
-
-- **Problem:** Developer trend signals are fragmented across GitHub, StackOverflow and Reddit.
-- **Built:** Unified analytics platform for ingesting, validating, transforming and exposing trend metrics.
-- **Engineering work:** Python ETL, Pandera data contracts, DuckDB analytical transformations, CI/CD validation, scheduled refresh workflows and frontend-ready outputs.
-- **Impact:** **133+ passing tests**, automated quality gates and public dashboard for technology ranking and monitoring.
-- **Stack:** Python, Pandera, DuckDB, GitHub Actions, Flutter Web, APIs.
-
-<div align="center">
-  <a href="https://github.com/Sam-24-dev/Technology-trend-analysis-platform/blob/main/docs/architecture/data-pipeline-architecture.png">
-    <img src="./assets/architecture/tech-trends-architecture.png" alt="Technology Trend Analysis Platform architecture" width="100%" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/Sam-24-dev/Technology-trend-analysis-platform">
-    <img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://sam-24-dev.github.io/Technology-trend-analysis-platform/">
-    <img src="https://img.shields.io/badge/Live_Demo-View_Dashboard-0078D4?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Sam-24-dev/Technology-trend-analysis-platform/blob/main/docs/architecture/data-pipeline-architecture.png">
-    <img src="https://img.shields.io/badge/Docs-Architecture_&_Runbooks-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white" />
-  </a>
-</div>
-
-<br>
-
-### 📊 [Customer Profile Analytics Dashboard (Power BI)](https://github.com/Sam-24-dev/customer-profile-analytics-powerbi)
-**Bootcamp-backed BI Case · Independently polished for portfolio delivery**
-
-> Customer segmentation, KPI storytelling and stakeholder-ready Power BI reporting.
-
-<div align="center">
-  <img src="./assets/thumbnails/customer-profile-preview.png" alt="Customer Profile preview" width="100%" />
-</div>
-
-- **Problem:** Business stakeholders needed a clearer view of customer value, premium spending behavior and segment-level opportunities.
-- **Built:** Reproducible workflow from raw dataset to Python preprocessing, clean CSV and Power BI dashboard.
-- **Analytics work:** DAX measures, customer segmentation, desktop/mobile layouts and executive narrative from context to insight to action.
-- **Impact:** Decision-focused dashboard supporting campaign planning through clear KPI storytelling and premium-spend segment discovery.
-- **Stack:** Power BI, DAX, Python, data cleaning, KPI modeling, dashboard storytelling.
-
-<div align="center">
-  <a href="https://github.com/Sam-24-dev/customer-profile-analytics-powerbi">
-    <img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://app.powerbi.com/view?r=eyJrIjoiNzE3YmU3ZDktN2M3Yi00ODY5LTk2OTktOGI0NmE3YmU1ZDdiIiwidCI6ImI3YWY4Y2FmLTgzZDgtNDY0NC04NWFlLTMxN2M1NDUyMjNjMSIsImMiOjR9&pageName=b29252d974b9cb52bd7f">
-    <img src="https://img.shields.io/badge/Power_BI-Open_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  </a>
-</div>
-
-<br>
-
-### 🛒 Grocery Sales BI Dashboard *(Analytical Case)*
-
-**BI / Revenue Opportunity Analysis**
-
-> Commercial KPI analysis with measurable revenue gap identification.
-
-- **Problem:** Seller performance varied significantly across markets and categories, reducing total revenue potential.
-- **Built:** Power BI dashboard with seller segmentation, revenue comparison, category analysis and market-level performance views.
-- **Analytics work:** DAX measures, KPI modeling, seller contribution analysis, variance analysis and commercial prioritization.
-- **Impact:** Identified a **$16.66K seller performance gap**, surfaced a top revenue category worth **$80.05K**, analyzed **23 active sellers** and highlighted **Tulsa** as the strongest market.
-- **Stack:** Power BI, DAX, Excel, KPI analysis, revenue analytics.
-
-<div align="center">
-  <a href="https://app.powerbi.com/view?r=eyJrIjoiOTk5YTE0MjItZTNiOC00ZmI0LWI1NDUtZDY2ZThjZTYxYmQ0IiwidCI6ImI3YWY4Y2FmLTgzZDgtNDY0NC04NWFlLTMxN2M1NDUyMjNjMSIsImMiOjR9">
-    <img src="https://img.shields.io/badge/Power_BI-View_Case-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  </a>
-</div>
-
----
-
-## 📁 Additional Projects
-
-### 🎮 [eSports Analytics Dashboard LATAM](https://github.com/Sam-24-dev/eSports-Analytics-Dashboard)
-
-**Hybrid Data Engineering + Analytics delivery for the LATAM eSports ecosystem.**
-
-<div align="center">
-  <img src="./assets/thumbnails/esports-preview.png" alt="eSports Analytics preview" width="100%" />
-</div>
-
-- Built a full pipeline: **MySQL → Python ETL → validated JSON contracts → web dashboard**.
-- Integrated **Random Forest projections (2026)** to combine descriptive and predictive analytics.
-- Delivered reliable outputs with **126 automated tests** and CI-driven deployment.
-- Consolidated visibility across teams, players, competitions, and prize performance.
-
-<div align="center">
-  <a href="https://github.com/Sam-24-dev/eSports-Analytics-Dashboard">
-    <img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://sam-24-dev.github.io/eSports-Analytics-Dashboard/">
-    <img src="https://img.shields.io/badge/Live_Demo-View_Dashboard-0078D4?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-
-<br>
-
-### 🌾 [Rice Crop Analytics Platform](https://github.com/Sam-24-dev/Analisis-Cultivo-Arroz)
-
-**Operational analytics platform combining ETL outputs, KPI views and strategic recovery modeling.**
-
-- Engineered pipeline: **MySQL → Python ETL → JSON outputs → 5-view web dashboard**.
-- Modeled strategic recovery from **-5.58% ROI to +15% target** (**+20.6 pts**).
-- Projected **+75% productivity uplift** with KPI-driven operational analysis.
-- Delivered reproducible implementation backed by automated ETL tests.
-
-<div align="center">
-  <a href="https://github.com/Sam-24-dev/Analisis-Cultivo-Arroz">
-    <img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://sam-24-dev.github.io/Analisis-Cultivo-Arroz/">
-    <img src="https://img.shields.io/badge/Live_Demo-View_Dashboard-2EA44F?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</div>
-
-<br>
-
-### 🏓 [Statistical Analysis — Ping Pong Precision Model](https://github.com/Sam-24-dev/Analisis-Ping-Pong)
-
-**Statistical modeling case packaged into dashboard-ready JSON/PNG outputs and a lightweight web report.**
-
-- Validated a **Negative Binomial model** with goodness-of-fit acceptance (**p = 0.6603**).
-- Processed **309 observations** and confirmed mean serve time under 2 seconds (**1.945s**).
-- Automated JSON/PNG exports from R pipeline for dashboard-ready delivery.
-- Improved interpretability by packaging statistical outputs into a lightweight web report.
-
-<div align="center">
-  <a href="https://github.com/Sam-24-dev/Analisis-Ping-Pong">
-    <img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://sam-24-dev.github.io/Analisis-Ping-Pong/">
-    <img src="https://img.shields.io/badge/Live_Report-Open_Analysis-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white" />
-  </a>
-</div>
-
-<br>
-
-### 🛰️ [NASA Space Apps Challenge 2025 — Weather for All](https://github.com/JairPalaguachi/Probability)
-
-**48-hour full-stack + applied analytics MVP recognized as a NASA Space Apps Global Nominee.**
-
-- Built MVP in **48 hours** during NASA Space Apps Challenge.
-- Processed **10 years** of climate-related data for **195+ countries**.
-- Delivered interactive map workflows with **<2s response time** for user exploration.
-- Recognized as **Galactic Problem Solver (Global Nominee)**.
-
-<div align="center">
-  <a href="https://github.com/JairPalaguachi/Probability">
-    <img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.youtube.com/watch?v=519T9N7JkZU">
-    <img src="https://img.shields.io/badge/YouTube-Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-</div>
-
----
-
-## 🛠️ Technical Stack
-
-<div align="center">
-
-| Category | Technologies |
-|:---------|:------------|
-| **💻 Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) |
-| **⚙️ Data Engineering & DBs** | ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
-| **🤖 Machine Learning** | ![Scikit-Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) |
-| **🧪 Testing & Quality** | ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white) ![Pandera](https://img.shields.io/badge/Pandera-Validation-2B9348?style=flat) |
-| **📊 Visualization & BI** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white) |
-| **🌐 Web & Mobile** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white) |
-| **🚀 DevOps & Cloud** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) |
-| **📚 Learning** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white) |
-
-</div>
-
----
-
-## 🏆 Certifications & Awards
-
-<div align="center">
-
-| 🎖️ Certification / Award | 🏢 Issuer | 📅 Status / Date | 🔗 Link |
-|:---|:---|:---:|:---:|
-| 📗 **Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)** | Microsoft | Issued: Mar 2026 | [📄 Credential](https://www.credly.com/badges/7ba4ed36-3918-4cc3-9661-8fa869b022ed) |
-| 📊 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)** | Microsoft | Credential verified | [📄 Credential](https://learn.microsoft.com/es-es/users/samirleonardocaizapastohernandez-2266/credentials/a021695b53220029) |
-| 📊 **Data Analyst Associate** | DataCamp | Issued: Mar 2026 | [📄 Credential](https://www.datacamp.com/certificate/DAA0019896448643) |
-| 🛠️ **ETL y ELT en Python** | DataCamp | Issued: Mar 2026 | [📄 Credential](https://www.datacamp.com/statement-of-accomplishment/course/cf1b953a1835bd22e0acf97bf28d289ffc151ed2?raw=1) |
-| 🌍 **Galactic Problem Solver** — Global Nominee | NASA Space Apps Challenge | Oct 2025 | [📄 View](https://portafolio-samir-tau.vercel.app/certificates/nasa-space-apps-2025.pdf) |
-| 🤖 **Curso de IA: De 0 a Agentes** | BIG school | Issued: Mar 2026 | [📜 Credential](https://certificados.thebigschool.com/wp-content/uploads/certs/MIA6/Certificado-Samir-Leonardo-Caizapasto-Hernandez-7zln8cny.pdf) |
-| 📊 **Data-Driven Decision Specialist** *(Bootcamp)* | ESPOL & MINTEL | Credential verified | [📄 Credential](https://www.acreditta.com/credential/9a908bad-12b0-4134-99ea-06ca940a92e3?utm_source=copy&resource_type=badge&resource=9a908bad-12b0-4134-99ea-06ca940a92e3)<br>[⭐ Top Project](https://sam-24-dev.github.io/eSports-Analytics-Dashboard/) |
-
-</div>
-
----
-
-## 🌎 Spoken Languages
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Spanish-Native-EA4335?style=for-the-badge" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/English-B1_Intermediate-0A66C2?style=for-the-badge" />
-  <br>
-  <i>Actively preparing for C1 certification</i>
-</div>
-
----
-
-## 👋 About Me
-
-**Junior Data Engineer & Data Analyst** | **Computer Engineering Student (ESPOL, 8th semester)**
-
-I’m a Computer Engineering student at ESPOL, currently in my 8th semester, building a dual-track data career across **Data Engineering** and **Business Intelligence**. My strongest focus is designing reliable, reproducible data pipelines with validation, testing and automated delivery, while also translating analytical outputs into dashboards and business recommendations.
-
-### What I bring
-
-- Self-directed Data Engineering projects with ETL/ELT workflows, Pandera validation, automated testing and CI/CD quality gates.
-- Analytics engineering foundations with SQL, DuckDB/dbt concepts, transformation layers and query optimization.
-- BI/Data Analysis delivery through Power BI, DAX, KPI modeling, customer segmentation and revenue opportunity analysis.
-- Portfolio-grade data products that connect raw data, validated artifacts, dashboards and clear stakeholder narratives.
-
----
-
-## 🔭 Current Focus
-
-| Focus Area | Current Work |
-|:--|:--|
-| 📊 **Applied BI delivery** | Strengthening Power BI modeling, DAX and business storytelling through stakeholder-ready dashboard projects. |
-| ☁️ **Cloud + dbt learning path** | Building stronger foundations in modern data stack practices, transformation workflows and analytics engineering standards. |
-| 🧩 **Portfolio refinement** | Improving project narratives, measurable impact and recruiter-facing positioning for Junior Data Engineer / Data Analyst opportunities. |
-
----
-
-<details>
-<summary><strong>📊 GitHub Activity, WakaTime & Contribution Snake</strong></summary>
-
-### GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://my-github-stats-woad.vercel.app/api/top-langs/?username=Sam-24-dev&layout=donut&theme=tokyonight&hide_border=true&langs_count=6" />
-  <img height="180em" src="https://streak-stats.demolab.com/?user=Sam-24-dev&theme=tokyonight&hide_border=true" />
-</div>
-
-### Weekly Coding Activity
-
-<div align="center">
-
-> *Real-time stats powered by [WakaTime](https://wakatime.com) — tracking every line of code I write.*
-
-<br>
-
-<a href="https://wakatime.com/@Sam24dev">
-  <img src="https://my-github-stats-woad.vercel.app/api/wakatime?username=Sam24dev&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800&v=20260401-1" alt="WakaTime Stats" />
-</a>
-
-</div>
-
-### Contribution Trend
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sam-24-dev&theme=tokyonight&hide_border=true&area=true&bg_color=1a1b27&color=70a5fd&line=38bdae&point=89ddff&title_color=c0caf5&axes_color=a9b1d6" width="100%" />
-</div>
-
-### Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
 </details>
 
----
-
-## 🤝 Let’s Connect
-
-**Open to Junior Data Engineer / Data Analyst roles (remote/hybrid, LATAM/US).**
-
-I’m ready to contribute from day one in data pipeline automation, analytics engineering, and decision-focused BI.
-
-<div align="center">
-  <a href="https://portafolio-samir-tau.vercel.app/cv/SamirCaizapastoCV.pdf">
-    <img src="https://img.shields.io/badge/📄_Resume-Download_CV-2b3137?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" />
-  </a>
-  <a href="https://portafolio-samir-tau.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-success?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/samir-caizapasto/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:samir.leonardo.caizapasto04@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
-
-<!-- Profile Views Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sam-24-dev&label=Profile%20Views&color=A960FF&style=flat" alt="Profile Views" />
-</p>
+[customer-pbi]: https://app.powerbi.com/view?r=eyJrIjoiNzE3YmU3ZDktN2M3Yi00ODY5LTk2OTktOGI0NmE3YmU1ZDdiIiwidCI6ImI3YWY4Y2FmLTgzZDgtNDY0NC04NWFlLTMxN2M1NDUyMjNjMSIsImMiOjR9&pageName=b29252d974b9cb52bd7f
+[grocery-pbi]: https://app.powerbi.com/view?r=eyJrIjoiOTk5YTE0MjItZTNiOC00ZmI0LWI1NDUtZDY2ZThjZTYxYmQ0IiwidCI6ImI3YWY4Y2FmLTgzZDgtNDY0NC04NWFlLTMxN2M1NDUyMjNjMSIsImMiOjR9
