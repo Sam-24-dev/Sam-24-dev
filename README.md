@@ -41,9 +41,9 @@ Our ESPOL team analyzed **28,329 property-year records** (2014–2023; 30 variab
 
 <a href="https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/blob/117f887416b9cd622447cfe73dc81eb52676f49e/docs/ui/screenshots/phase-6/como-funciona-desktop.png"><img src="./assets/thumbnails/ridefare-phase-6-how-it-works.webp" width="700" alt="Original RideFare Phase 6 documentation screenshot showing the How It Works page and the start of its data lifecycle overview" /></a>
 
-Validated rows flow through SQL marts to weighted fare aggregates and dashboard exports. The versioned example uses **four rides and four weather records** to demonstrate the pipeline, not market behavior. Fare ML is experimental.
+Validated rows flow through SQL marts to weighted fare aggregates and dashboard exports. The versioned example uses **four rides and four weather records** to demonstrate the pipeline, not market behavior. Fare ML is experimental. The manually deployed revision `97677446` passed CI and Ubuntu build/transfer validation.
 
-[Phase 6 screenshot, not the current deployment](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/blob/117f887416b9cd622447cfe73dc81eb52676f49e/docs/ui/screenshots/phase-6/como-funciona-desktop.png) · [Versioned README](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/blob/117f887416b9cd622447cfe73dc81eb52676f49e/README.md) · [Closeout PR](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/pull/30) · [Demo](https://ride-fare-etl-pipeline-web.vercel.app/)
+[Phase 6 screenshot, not the current deployment](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/blob/117f887416b9cd622447cfe73dc81eb52676f49e/docs/ui/screenshots/phase-6/como-funciona-desktop.png) · [Versioned README](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/blob/3a276ecfc91d0273f1002c355cfb754e81136d9d/README.md) · [CI evidence](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/actions/runs/47594578388) · [Ubuntu validation](https://github.com/Sam-24-dev/RideFare-ETL-Pipeline/actions/runs/47597524004) · [Demo](https://ride-fare-etl-pipeline-web.vercel.app/)
 
 ### 03 · [Technology Trend Analysis Platform](https://github.com/Sam-24-dev/Technology-trend-analysis-platform)
 
