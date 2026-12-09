@@ -174,18 +174,18 @@ CI/CD and Tests reflect configured flags, not workflow results. Docs and Demo in
 
 <!-- SIGNAL-DESK-STATS:START -->
 
-<a href="https://github.com/Sam-24-dev?tab=overview"><img src="./assets/profile/github-activity-snapshot.svg" width="586" alt="1,442 contributions, 25 public repositories; 3-day ending streak, 55-day longest streak. Calendar through 05 Dec 2026 UTC." /></a>
+<a href="https://github.com/Sam-24-dev?tab=overview"><img src="./assets/profile/github-activity-snapshot.svg" width="586" alt="1,437 contributions, 25 public repositories; 0-day ending streak, 55-day longest streak. Calendar through 08 Dec 2026 UTC." /></a>
 
 <img src="./assets/profile/github-languages-snapshot.svg" width="586" alt="Jupyter Notebook 40.4%, Python 25.1%, Dart 18.7%, TypeScript 11.5%, CSS 2.0%, Other 2.3%. Byte shares, not proficiency." />
 
-**Calendar:** 07 Dec 2025 – 05 Dec 2026 (UTC, inclusive). **Collected:** 05 Dec 2026 23:23 Guayaquil / 06 Dec 2026 04:23 UTC. GitHub may revise past dates. [Sources and methodology](./docs/profile-stats.md)
+**Calendar:** 10 Dec 2025 – 08 Dec 2026 (UTC, inclusive). **Collected:** 09 Dec 2026 16:27 Guayaquil / 09 Dec 2026 21:27 UTC. GitHub may revise past dates. [Sources and methodology](./docs/profile-stats.md)
 
 ### Contribution Snake
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/github-snake-static.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake.svg" width="880" alt="Contribution Snake over the GitHub calendar. Reduced-motion view: static calendar through 05 Dec 2026 UTC." loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake.svg" width="880" alt="Contribution Snake over the GitHub calendar. Reduced-motion view: static calendar through 08 Dec 2026 UTC." loading="lazy" />
 </picture>
 
 [View the static calendar](./assets/profile/github-snake-static.svg)
