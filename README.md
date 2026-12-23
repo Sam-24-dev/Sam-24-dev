@@ -174,18 +174,18 @@ CI/CD and Tests reflect configured flags, not workflow results. Docs and Demo in
 
 <!-- SIGNAL-DESK-STATS:START -->
 
-<a href="https://github.com/Sam-24-dev?tab=overview"><img src="./assets/profile/github-activity-snapshot.svg" width="586" alt="1,434 contributions, 25 public repositories; 2-day ending streak, 55-day longest streak. Calendar through 15 Dec 2026 UTC." /></a>
+<a href="https://github.com/Sam-24-dev?tab=overview"><img src="./assets/profile/github-activity-snapshot.svg" width="586" alt="1,447 contributions, 25 public repositories; 2-day ending streak, 55-day longest streak. Calendar through 22 Dec 2026 UTC." /></a>
 
-<img src="./assets/profile/github-languages-snapshot.svg" width="586" alt="Jupyter Notebook 39.1%, Python 26.3%, Dart 19.1%, TypeScript 11.1%, CSS 2.0%, Other 2.3%. Byte shares, not proficiency." />
+<img src="./assets/profile/github-languages-snapshot.svg" width="586" alt="Jupyter Notebook 35.9%, Python 31.6%, Dart 17.9%, TypeScript 10.2%, CSS 1.8%, Other 2.5%. Byte shares, not proficiency." />
 
-**Calendar:** 17 Dec 2025 – 15 Dec 2026 (UTC, inclusive). **Collected:** 16 Dec 2026 12:26 Guayaquil / 16 Dec 2026 17:26 UTC. GitHub may revise past dates. [Sources and methodology](./docs/profile-stats.md)
+**Calendar:** 24 Dec 2025 – 22 Dec 2026 (UTC, inclusive). **Collected:** 23 Dec 2026 09:06 Guayaquil / 23 Dec 2026 14:06 UTC. GitHub may revise past dates. [Sources and methodology](./docs/profile-stats.md)
 
 ### Contribution Snake
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/github-snake-static.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake.svg" width="880" alt="Contribution Snake over the GitHub calendar. Reduced-motion view: static calendar through 15 Dec 2026 UTC." loading="lazy" />
+  <img src="https://raw.githubusercontent.com/Sam-24-dev/Sam-24-dev/output/github-contribution-grid-snake.svg" width="880" alt="Contribution Snake over the GitHub calendar. Reduced-motion view: static calendar through 22 Dec 2026 UTC." loading="lazy" />
 </picture>
 
 [View the static calendar](./assets/profile/github-snake-static.svg)
